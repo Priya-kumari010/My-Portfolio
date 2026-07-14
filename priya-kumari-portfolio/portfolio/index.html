@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Priya Kumari — Full Stack Developer</title>
+<meta name="description" content="Priya Kumari — Full Stack Developer specializing in the MERN stack. Portfolio, projects, and skills." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="top">
+  <a class="nav__mark" href="#top">PK<span class="nav__mark-dot">.</span></a>
+  <nav class="nav__links">
+    <a href="#about">About</a>
+    <a href="#stack">Stack</a>
+    <a href="#work">Work</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav__cta" href="assets/Priya_Kumari_Resume.pdf" download>Résumé ↓</a>
+  <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__text">
+      <p class="eyebrow">Full&nbsp;Stack&nbsp;Developer — MERN</p>
+      <h1 class="hero__name">Priya<br/>Kumari</h1>
+      <p class="hero__pitch">
+        I build products from the database up — designing schemas, shipping APIs,
+        and finishing the job with interfaces people actually enjoy using.
+        Currently pursuing my MCA while building full-stack applications end to end.
+      </p>
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--primary">View projects</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+      <div class="hero__links">
+        <a href="https://github.com/Priya-kumari010" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/priya-kumari" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://leetcode.com/u/priya_kumari09/" target="_blank" rel="noopener">LeetCode</a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="portrait">
+        <img src="assets/profile.jpg" alt="Portrait of Priya Kumari" />
+      </div>
+
+      <div class="stack-diagram" id="stackDiagram" aria-hidden="true">
+        <div class="stack-layer stack-layer--ui" style="--i:0">
+          <span class="stack-layer__label">UI</span>
+          <span class="stack-layer__tags">React · Vite · Tailwind</span>
+        </div>
+        <div class="stack-layer stack-layer--api" style="--i:1">
+          <span class="stack-layer__label">API</span>
+          <span class="stack-layer__tags">Node.js · Express · JWT</span>
+        </div>
+        <div class="stack-layer stack-layer--data" style="--i:2">
+          <span class="stack-layer__label">DATA</span>
+          <span class="stack-layer__tags">MongoDB · MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-head">
+      <p class="eyebrow">01 — About</p>
+      <h2>Every layer, on purpose.</h2>
+    </div>
+    <div class="about__body">
+      <p>
+        I'm a full-stack developer based in Ghaziabad, India, currently completing my
+        Master of Computer Applications at ABES Engineering College. My work spans the
+        entire stack — from responsive, accessible interfaces in React, through REST
+        APIs and authentication in Node.js and Express, down to schema design in
+        MongoDB and MySQL.
+      </p>
+      <p>
+        I care about writing code that's easy to hand off: clear structure, sensible
+        naming, and interfaces that don't need a manual. Outside of coursework, I
+        compete on LeetCode to keep my fundamentals sharp and build side projects to
+        learn the parts of the stack that class doesn't cover.
+      </p>
+    </div>
+  </section>
+
+  <!-- STACK / SKILLS -->
+  <section class="skills" id="stack">
+    <div class="section-head">
+      <p class="eyebrow">02 — Skills</p>
+      <h2>The stack, layer by layer.</h2>
+    </div>
+
+    <div class="skills__grid">
+      <div class="skill-card skill-card--ui">
+        <span class="skill-card__tag">Layer 01</span>
+        <h3>Interface</h3>
+        <ul>
+          <li>React.js &amp; Vite</li>
+          <li>JavaScript (ES6+)</li>
+          <li>HTML5 &amp; CSS3</li>
+          <li>Bootstrap · Tailwind CSS</li>
+          <li>Responsive, mobile-first design</li>
+        </ul>
+      </div>
+
+      <div class="skill-card skill-card--api">
+        <span class="skill-card__tag">Layer 02</span>
+        <h3>Server &amp; API</h3>
+        <ul>
+          <li>Node.js &amp; Express.js</li>
+          <li>REST API design</li>
+          <li>JWT authentication</li>
+          <li>Java (Swing, AWT)</li>
+          <li>Python</li>
+        </ul>
+      </div>
+
+      <div class="skill-card skill-card--data">
+        <span class="skill-card__tag">Layer 03</span>
+        <h3>Data &amp; Systems</h3>
+        <ul>
+          <li>MongoDB</li>
+          <li>MySQL &amp; JDBC</li>
+          <li>AWS · Linux</li>
+          <li>Git &amp; GitHub</li>
+          <li>DSA &amp; OOP fundamentals</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="work" id="work">
+    <div class="section-head">
+      <p class="eyebrow">03 — Work</p>
+      <h2>Selected projects.</h2>
+    </div>
+
+    <div class="projects">
+
+      <article class="project">
+        <div class="project__index">01</div>
+        <div class="project__content">
+          <h3>AI-LMS System</h3>
+          <p class="project__stack">React.js · Vite · Node.js · Express.js · MongoDB · JWT</p>
+          <p class="project__desc">
+            A full-stack, AI-driven Learning Management System for managing courses,
+            users, and learning materials dynamically. Secure JWT-based auth, a
+            responsive mobile-first UI, and RESTful APIs backed by a scalable MongoDB
+            data layer.
+          </p>
+          <ul class="project__points">
+            <li>Architected end-to-end LMS covering course, user, and content management</li>
+            <li>Implemented secure login/registration flows with JWT authentication</li>
+            <li>Built REST APIs in Node.js/Express for efficient content delivery</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__index">02</div>
+        <div class="project__content">
+          <h3>Student Result Analyzer</h3>
+          <p class="project__stack">HTML · CSS · JavaScript</p>
+          <p class="project__desc">
+            A responsive front-end application for recording and analyzing student
+            academic results, with automatic grade calculation and visual performance
+            dashboards.
+          </p>
+          <ul class="project__points">
+            <li>Dynamic subject entry with marks validation and pass/fail logic</li>
+            <li>Automatic percentage, CGPA, and grade calculation</li>
+            <li>Interactive charts and result summaries via DOM manipulation</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__index">03</div>
+        <div class="project__content">
+          <h3>Quiz Application</h3>
+          <p class="project__stack">Java (Swing, AWT) · JDBC · MySQL · MVC</p>
+          <p class="project__desc">
+            A desktop quiz application built with Java Swing and AWT, with full CRUD
+            functionality and persistent storage via JDBC and MySQL.
+          </p>
+          <ul class="project__points">
+            <li>Real-time CRUD operations for quiz content and results</li>
+            <li>Reliable MySQL persistence through JDBC drivers</li>
+            <li>Modular codebase following OOP and MVC principles</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education" id="education">
+    <div class="section-head">
+      <p class="eyebrow">04 — Background</p>
+      <h2>Education.</h2>
+    </div>
+
+    <div class="edu-grid">
+      <div class="edu-col edu-col--full">
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">Aug 2025 — Present</span>
+            <span class="timeline__title">Master of Computer Applications (MCA)</span>
+            <span class="timeline__place">ABES Engineering College</span>
+          </li>
+          <li>
+            <span class="timeline__date">Sep 2021 — Jun 2024</span>
+            <span class="timeline__title">Bachelor's Degree</span>
+            <span class="timeline__place">Asian International University</span>
+          </li>
+          <li>
+            <span class="timeline__date">Apr 2020 — Jun 2021</span>
+            <span class="timeline__title">Class XII</span>
+            <span class="timeline__place">Kendriya Vidyalaya School, Ballia</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="certs" id="certificates">
+    <div class="section-head">
+      <p class="eyebrow">05 — Proof of Work</p>
+      <h2>Certificates &amp; recognition.</h2>
+      <p class="certs__note">A growing shelf — more gets added as I complete new courses and programs.</p>
+    </div>
+
+    <div class="certs__grid">
+
+      <button class="cert-card" data-full="assets/certificates/java-masterclass-udemy.jpg"
+              data-title="Java Masterclass: The Complete Guide" data-issuer="Udemy · Instructor Aniket Jain"
+              data-date="Issued June 23, 2024 · 5 total hours">
+        <span class="cert-card__thumb">
+          <img src="assets/certificates/java-masterclass-udemy.jpg" alt="Java Masterclass certificate of completion, Udemy" loading="lazy" />
+          <span class="cert-card__view">View certificate ↗</span>
+        </span>
+        <span class="cert-card__body">
+          <span class="cert-card__tag">Course</span>
+          <span class="cert-card__title">Java Masterclass: The Complete Guide</span>
+          <span class="cert-card__meta">Udemy — June 2024</span>
+        </span>
+      </button>
+
+      <button class="cert-card" data-full="assets/certificates/kvs-national-integration-camp.jpg"
+              data-title="K.V.S. National Integration Camp 2018–19" data-issuer="Kendriya Vidyalaya Sangathan, Varanasi Region"
+              data-date="2nd Position · Group Dance (Mongolia) · Sept 2018">
+        <span class="cert-card__thumb">
+          <img src="assets/certificates/kvs-national-integration-camp.jpg" alt="K.V.S. National Integration Camp 2018-19 certificate" loading="lazy" />
+          <span class="cert-card__view">View certificate ↗</span>
+        </span>
+        <span class="cert-card__body">
+          <span class="cert-card__tag">Recognition</span>
+          <span class="cert-card__title">National Integration Camp — 2nd Place, Group Dance</span>
+          <span class="cert-card__meta">KVS Varanasi Region — 2018</span>
+        </span>
+      </button>
+
+      <button class="cert-card" data-full="assets/certificates/PythonEssential2.jpeg"
+              data-title="Python Essential-2" data-issuer="Python Essential-2"
+              data-date="Python Essential-2">
+        <span class="cert-card__thumb">
+          <img src="assets/certificates/PythonEssential2.jpeg" alt="Python Essential-2" loading="lazy" />
+          <span class="cert-card__view">View certificate ↗</span>
+        </span>
+        <span class="cert-card__body">
+          <span class="cert-card__tag">Course</span>
+          <span class="cert-card__title">Python Essential-2</span>
+          <span class="cert-card__meta">Python Essential-2</span>
+        </span>
+      </button>
+
+        <button class="cert-card" data-full="assets/certificates/HackIndiaCertificate.jpeg"
+              data-title="HackIndiaCertificate" data-issuer="Python Essential-2"
+              data-date="HackIndiaCertificate">
+        <span class="cert-card__thumb">
+          <img src="assets/certificates/HackIndiaCertificate.jpeg" alt="Python Essential-2" loading="lazy" />
+          <span class="cert-card__view">View certificate ↗</span>
+        </span>
+        <span class="cert-card__body">
+          <span class="cert-card__tag">Course</span>
+          <span class="cert-card__title">HackIndia Hackathon</span>
+          <span class="cert-card__meta">HackIndiaCertificate</span>
+        </span>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="achievements">
+    <div class="section-head">
+      <p class="eyebrow">06 — Achievements</p>
+      <h2>Beyond the classroom.</h2>
+    </div>
+    <ul class="cert-list cert-list--wide">
+      <li><span>Participant, ABES EC College Hackathon</span><span class="cert-list__from">Cross-functional team build</span></li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <p class="eyebrow">07 — Contact</p>
+      <h2>Let's build something.</h2>
+      <p class="contact__lede">
+        Open to full-stack developer roles and internship opportunities.
+        The fastest way to reach me is email.
+      </p>
+      <a class="contact__email" href="mailto:priyat0535@gmail.com">priyat0535@gmail.com</a>
+      <div class="contact__row">
+        <span>+91 8081673213</span>
+        <span>Ghaziabad, Uttar Pradesh, India</span>
+      </div>
+      <div class="contact__links">
+        <a href="https://github.com/Priya-kumari010" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://linkedin.com/in/priya-kumari" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://leetcode.com/u/priya_kumari09/" target="_blank" rel="noopener">LeetCode ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Priya Kumari</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lightbox__backdrop" data-close></div>
+  <div class="lightbox__panel" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <button class="lightbox__close" data-close aria-label="Close">✕</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+    <div class="lightbox__info">
+      <p class="lightbox__title" id="lightboxTitle"></p>
+      <p class="lightbox__issuer" id="lightboxIssuer"></p>
+      <p class="lightbox__date" id="lightboxDate"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
